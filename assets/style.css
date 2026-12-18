@@ -227,3 +227,6 @@ ul.dots li{margin:6px 0}
 /* Play: under construction */
 .play-img{margin:auto 0;display:flex;justify-content:center}
 .play-img img{width:min(420px,70%);height:auto;image-rendering:pixelated}
+.dots i{font-style:normal;animation:dot 1.4s infinite both}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes dot{0%,80%,100%{opacity:0}40%{opacity:1}}
