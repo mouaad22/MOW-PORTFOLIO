@@ -224,3 +224,6 @@ ul.dots li{margin:6px 0}
 .media.phones{display:flex;gap:clamp(12px,1.6vw,24px);align-items:flex-end}
 .media.phones img{width:min(190px,calc((100% - 48px) / 3));height:auto;display:block}
 .btn.is-disabled{opacity:.4;cursor:not-allowed;pointer-events:none}
+/* Play: under construction */
+.play-img{margin:auto 0;display:flex;justify-content:center}
+.play-img img{width:min(420px,70%);height:auto;image-rendering:pixelated}
