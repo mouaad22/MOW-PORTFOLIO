@@ -92,7 +92,8 @@
         <p><b>Trade-offs I accepted:</b> no push notifications on iOS in exchange for zero install, and dealing with browser permission issues (location on iPhone took real field testing).</p>
 
         <h3 class="display h2" style="font-size:clamp(22px,2vw,30px);margin-top:48px">Conditions first.</h3>
-        <p>Before picking a route, paddlers need to know one thing: is the sea OK today? Wind decides the route and whether it's safe, so the app opens on a wind rose that reads at a glance, with the winds named in Catalan, the way locals talk about them. It's an interactive Rive animation driven by live weather and sea data.</p>
+        <p>Before picking a route, paddlers need to know one thing: is the sea OK today? Wind decides the route and whether it's safe, so the app opens on a wind rose that reads at a glance, with the winds named in Catalan, the way locals talk about them. I built it in Rive, where a small view model (wind angle and wind name) drives a state machine: the rose turns to the wind and that wind's cherub blows. Try it below; it starts on today's real wind.</p>
+        <div class="wind" data-wind-demo></div>
 
         <h3 class="display h2" style="font-size:clamp(22px,2vw,30px);margin-top:48px">A watercolour identity.</h3>
         <p>A watercolour illustration system for a small local business: warm and local, not corporate. Painted points of interest are easier to recognise from the water than photos, and the client loves them.</p>
@@ -173,5 +174,6 @@
 })();
 </script>
 <script src="assets/phone-demo.js"></script>
+<script src="assets/wind-demo.js"></script>
 </body>
 </html>
