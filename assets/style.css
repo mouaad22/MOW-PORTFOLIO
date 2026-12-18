@@ -4,7 +4,7 @@
 
 :root{
   --ink:#0f0f0f;--paper:#fff;
-  --bg:#E8AC6C;--fg:#450600;           /* current project colours, set per slide */
+  --bg:#E8AC6C;--fg:#340400;           /* current project colours, set per slide */
   --display:"The Neue Black",Impact,"Arial Black",sans-serif;
   --mono:"Departure Mono",ui-monospace,Consolas,monospace;
   --wdth:28;                            /* The Neue Black width axis: 0 condensed, 100 expanded */
