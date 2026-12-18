@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo-circle.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/TheNeueBlackVF.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/DepartureMono.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=1797605397">
+<link rel="stylesheet" href="assets/style.css?v=1797605527">
 </head>
 <body class="case">
 <div class="shell">
@@ -93,6 +93,10 @@
 
         <h3 class="display h2" style="font-size:clamp(22px,2vw,30px);margin-top:48px">Conditions first.</h3>
         <p>Before picking a route, paddlers need to know one thing: is the sea OK today? Wind decides the route and whether it's safe, so the app opens on a wind rose that reads at a glance, with the winds named in Catalan, the way locals talk about them. I built it in Rive, where a small view model (wind angle and wind name) drives a state machine: the rose turns to the wind and that wind's cherub blows. Try it below; it starts on today's real wind.</p>
+        <div class="pics two rive-ctx">
+          <figure><img src="assets/img/sablava/wind-tile.webp" alt="Traditional ceramic tile of a wind rose with the Catalan wind names and four blowing cherubs" loading="lazy"><figcaption>The reference: a traditional Catalan wind rose tile, the way locals name the winds.</figcaption></figure>
+          <figure><img src="assets/img/sablava/rive-editor.webp" alt="Rive editor showing the watercolour wind rose and its state machine: entry, idle, thinking, then one state for each wind" loading="lazy"><figcaption>In Rive: the watercolour redraw and its state machine. Idle, thinking, then one state for each wind.</figcaption></figure>
+        </div>
         <div class="wind" data-wind-demo></div>
 
         <h3 class="display h2" style="font-size:clamp(22px,2vw,30px);margin-top:48px">A watercolour identity.</h3>
@@ -173,7 +177,7 @@
   spy();
 })();
 </script>
-<script src="assets/phone-demo.js?v=1797605397"></script>
-<script src="assets/wind-demo.js?v=1797605397"></script>
+<script src="assets/phone-demo.js?v=1797605527"></script>
+<script src="assets/wind-demo.js?v=1797605527"></script>
 </body>
 </html>

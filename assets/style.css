@@ -217,3 +217,4 @@ ul.dots li{margin:6px 0}
   body:not(.case) .panel>.fit{position:relative;display:flex;flex-direction:column;zoom:var(--k,1);height:calc(100% / var(--k,1));min-height:0}
 }
 @media (max-width:860px){body:not(.case) .panel>.fit{display:flex;flex-direction:column;flex:1}}
+.pics.rive-ctx{align-items:start}.pics figure{margin:0}
