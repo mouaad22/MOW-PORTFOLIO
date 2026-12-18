@@ -79,9 +79,9 @@ a{color:inherit}
 
 /* ---------- case page ---------- */
 .case .shell{grid-template-columns:var(--caseLeft) 1fr}
-.case .side{padding-left:clamp(20px,2.4vw,40px);padding-right:16px}
-.case .logo{width:clamp(48px,4.4vw,64px)}
-.case .side .nav{margin-top:auto}
+.case .side{padding-right:16px}
+/* same logo and menu position as home: an invisible copy of the intro keeps the vertical rhythm */
+.case .hello.spacer{visibility:hidden;width:calc(var(--left) - 2 * clamp(24px,3.3vw,48px));flex:none}
 .case .side .links{margin-top:auto}
 .case .stage{overflow:auto;scroll-behavior:smooth}
 .tocwrap{position:sticky;top:0;height:0;z-index:3}
@@ -138,6 +138,7 @@ ul.dots li{margin:6px 0}
   .case .shell{grid-template-columns:1fr}
   .case .side{position:sticky;top:0;z-index:5;flex-direction:row;align-items:center;gap:14px;padding:12px 16px;overflow-x:auto}
   .case .logo{width:36px;flex:none}
+  .case .hello.spacer{display:none}
   .case .nav{flex-direction:row;flex-wrap:nowrap;margin:0;gap:10px;white-space:nowrap}
   .case .nav a{font-size:14px}
   .case .side .nav{margin-top:0}.case .side .links{display:none}
