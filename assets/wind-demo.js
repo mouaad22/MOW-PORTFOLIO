@@ -20,9 +20,18 @@
   const btns = [...root.querySelectorAll(".wd-btns button")];
   let r, vm, cycle = null, live = null;
 
+  let fired = false;
   function show(i, label) {
-    if (!vm) return;
+    if (!r || !vm) return;
     const [name, dir, deg] = WINDS[i];
+    // The state machine ends on a show-* state and has no way back, so each new
+    // pick restarts it from idle before feeding the new wind.
+    if (fired) {
+      r.reset({ stateMachines: "State Machine 1", autoplay: true, autoBind: true });
+      r.resizeDrawingSurfaceToCanvas();
+      vm = r.viewModelInstance || vm;
+    }
+    fired = true;
     vm.number("windAngle").value = deg;
     vm.string("windName").value = name;
     vm.trigger("start").trigger();
