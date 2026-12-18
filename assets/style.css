@@ -117,7 +117,7 @@ a{color:inherit}
 .stat{border-top:1.5px solid currentColor;padding-top:8px}
 .stat .n{font-family:var(--display);font-variation-settings:"wdth" var(--wdth);font-size:clamp(40px,4.4vw,64px);line-height:1}
 .stat .l{font-size:13px;text-transform:uppercase;letter-spacing:.05em}
-.demo{margin-top:22px;background:#0b0b0b;padding:8px clamp(8px,2vw,24px);outline:2px solid var(--fg)}
+.demo{margin-top:22px;background:var(--fg);padding:8px clamp(8px,2vw,24px);outline:2px solid var(--fg)}
 .demo iframe{display:block;width:100%;height:760px;border:0}
 .demo-home{margin-top:0;padding:4px clamp(10px,1.4vw,20px)}
 .demo-home iframe{height:360px}

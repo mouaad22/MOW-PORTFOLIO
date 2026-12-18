@@ -103,6 +103,37 @@ body.mini .foot{margin-top:12px}
 .dd button .val{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 body.mini .sec h4{white-space:nowrap}
 @media (max-width:700px){body.mini .panel{grid-template-columns:1fr 1fr}body.mini .sec{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* ---------- site skin: when embedded in the portfolio, match the page ---------- */
+@font-face{font-family:"The Neue Black";src:url("../assets/fonts/TheNeueBlackVF.woff2") format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Departure Mono";src:url("../assets/fonts/DepartureMono.woff2") format("woff2");font-weight:400;font-display:swap}
+body.embed{--sk-bg:#450600;--sk-fg:#E8AC6C;--blue:#E8AC6C;--line:#E8AC6C55;--txt:#E8AC6C;--mut:#E8AC6CB3;
+  color:var(--sk-fg);font:13px/1.4 "Departure Mono",ui-monospace,Consolas,monospace;-webkit-font-smoothing:antialiased}
+body.embed .panel{background:transparent;border:1.5px solid var(--sk-fg);border-radius:0;box-shadow:none}
+body.embed .ph{text-transform:uppercase;letter-spacing:.06em;font-weight:400;border-bottom:1.5px solid var(--sk-fg)}
+body.embed .ph small{color:var(--mut);text-transform:none;letter-spacing:0}
+body.embed .sec{border-bottom:1.5px solid var(--line)}
+body.embed .sec h4{font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:11px;color:var(--mut)}
+body.embed .row label{color:var(--sk-fg)}
+body.embed .dd button{background:transparent;border:1.5px solid var(--line);border-radius:0;color:var(--sk-fg)}
+body.embed .dd button:hover,body.embed .dd.open button{border-color:var(--sk-fg)}
+body.embed .menu{background:var(--sk-bg);border:1.5px solid var(--sk-fg);border-radius:0;box-shadow:4px 4px 0 #00000055}
+body.embed .menu div{border-radius:0;color:var(--sk-fg)}
+body.embed .menu div.hl{background:var(--sk-fg);color:var(--sk-bg)}
+body.embed path[fill="#a78bfa"]{fill:var(--sk-fg)}
+body.embed .tg{border-radius:0;background:transparent;box-shadow:inset 0 0 0 1.5px var(--sk-fg)}
+body.embed .tg::after{border-radius:0;background:var(--sk-fg)}
+body.embed .tg.on{background:var(--sk-fg)}body.embed .tg.on::after{background:var(--sk-bg)}
+body.embed .hmi{border-radius:0;box-shadow:0 0 0 1.5px var(--sk-fg)}
+body.embed .chip{border:1.5px solid var(--sk-fg);border-radius:0;color:var(--sk-fg)}
+body.embed .chip b{color:var(--sk-fg);font-weight:400;text-transform:uppercase;letter-spacing:.04em}
+body.embed .btn{border-radius:0;background:var(--sk-fg);color:var(--sk-bg);text-transform:uppercase;letter-spacing:.08em;padding:6px 12px 5px}
+body.embed .btn:hover{background:var(--sk-fg);filter:brightness(1.15)}
+body.embed #wall{border-radius:0;background:var(--sk-bg)}
+body.embed #wall::after{background:linear-gradient(to bottom,#450600cc 0%,#45060000 15%,#45060000 35%,#450600dd 68%,#450600 82%)}
+body.embed #count{font-family:"The Neue Black",Impact,sans-serif;font-weight:900;font-variation-settings:"wdth" 28;letter-spacing:-.01em;color:#fff}
+body.embed #count span{color:var(--sk-fg)!important}
+body.embed .outcome .body{color:var(--sk-fg)}
 </style></head><body>
 <div class="wrap">
   <p class="eyebrow">01 · The template</p>
