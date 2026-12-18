@@ -144,11 +144,21 @@ body.embed #wall::after{background:linear-gradient(to bottom,#E8AC6Ccc 0%,#E8AC6
 body.embed #count{font-family:"The Neue Black",Impact,sans-serif;font-weight:900;font-variation-settings:"wdth" 28;letter-spacing:-.01em;color:var(--brn)}
 body.embed #count span{color:var(--brn)!important;opacity:.65}
 body.embed .outcome .body{color:var(--brn)}
+body.embed .panel .sec{padding:8px 14px}
+body.embed .row{gap:10px}
+body.embed .row label{flex:0 0 76px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+body.embed .dd{flex:1 1 0;min-width:0}
+body.embed .dd button{width:100%;gap:8px}
+body.embed .dd button .lead{flex:none;display:flex;align-items:center}
+body.embed .dd button .lead:empty{display:none}
+body.embed .dd button .val{flex:1 1 auto;min-width:0;text-align:left}
+body.embed .dd button .chev{flex:none;margin-left:0}
+body.embed .tg{margin-left:auto}
 body.mini .col{gap:10px}
 body.embed .chip,body.embed .btn{font-size:11px;line-height:1.3;white-space:nowrap}
-body.embed .col .right{flex-wrap:wrap;justify-content:flex-end}
-body.embed .col>.chip{white-space:normal;text-align:right}
-@media (min-width:560px){body.embed:not(.mini) .stage{grid-template-columns:220px 1fr!important;gap:20px}body.embed:not(.mini) .panel{order:0!important}}
+body.embed .col .right{flex-wrap:nowrap;justify-content:flex-end;min-width:0;max-width:100%}body.embed #status{min-width:0;overflow:hidden;text-overflow:ellipsis}body.embed #replay{flex:none}
+body.embed .col>.chip{white-space:normal;text-align:left}
+@media (min-width:560px){body.embed:not(.mini) .stage{grid-template-columns:264px 1fr!important;gap:20px}body.embed:not(.mini) .panel{order:0!important}}
 body.embed .row label{flex:0 0 78px}
 </style></head><body>
 <div class="wrap">
