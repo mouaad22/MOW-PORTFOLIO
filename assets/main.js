@@ -32,6 +32,7 @@
     panels.forEach(p => (p.hidden = p !== panel));
     stage.style.setProperty("--bg", panel.dataset.bg);
     stage.style.setProperty("--fg", panel.dataset.fg);
+    document.body.style.setProperty("--side", panel.dataset.fg);
     if (!reduce) { panel.classList.remove("enter"); void panel.offsetWidth; panel.classList.add("enter"); }
     panel.scrollTop = 0;
     fitPanel(panel);

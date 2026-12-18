@@ -25,7 +25,7 @@ a{color:inherit}
 
 /* ---------- layout ---------- */
 .shell{display:grid;grid-template-columns:var(--left) 1fr;height:100vh;height:100dvh}
-.side{position:relative;display:flex;flex-direction:column;padding:clamp(40px,5.6vh,64px) clamp(24px,3.3vw,48px) clamp(32px,5vh,56px);overflow:hidden}
+.side{background:var(--side,var(--ink));transition:background .45s ease;position:relative;display:flex;flex-direction:column;padding:clamp(40px,5.6vh,64px) clamp(24px,3.3vw,48px) clamp(32px,5vh,56px);overflow:hidden}
 .logo{display:block;width:clamp(64px,6.6vw,96px);color:var(--paper)}
 .logo svg{display:block;width:100%;height:auto}
 .hello{font-size:clamp(22px,2.1vw,32px);line-height:1.08;margin:clamp(28px,4.4vh,44px) 0 0;max-width:15em}
@@ -34,7 +34,7 @@ a{color:inherit}
 .nav{list-style:none;margin:clamp(32px,5vh,52px) 0 0;padding:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
 .nav a{font-size:clamp(20px,1.95vw,28px);line-height:1.2;text-decoration:none;text-transform:uppercase;padding:0 6px;margin-left:-6px;letter-spacing:.04em}
 .nav a:hover{background:#ffffff22}
-.nav a[aria-current="page"]{background:var(--paper);color:var(--ink)}
+.nav a[aria-current="page"]{background:var(--paper);color:var(--side,var(--ink))}
 .links{margin-top:auto;display:flex;gap:18px;font-size:15px}
 .links a{text-decoration:none}
 .links a:hover{text-decoration:underline}
