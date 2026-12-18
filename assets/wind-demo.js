@@ -8,12 +8,12 @@
     ["Migjorn", "S", 180], ["Garbí", "SW", 225], ["Ponent", "W", 270], ["Mestral", "NW", 315],
   ];
   root.innerHTML = `
-    <div class="wd-stage"><canvas width="720" height="720" aria-label="Animated wind rose"></canvas></div>
+    <div class="wd-stage"><span class="wd-live-tag">● Live Rive · State Machine 1</span><canvas width="720" height="720" aria-label="Animated wind rose"></canvas></div>
     <div class="wd-side">
       <p class="wd-status">Loading today's wind at Aiguablava…</p>
       <div class="wd-btns">${WINDS.map((w, i) => `<button type="button" data-i="${i}"><b>${w[0]}</b><span>${w[1]}</span></button>`).join("")}</div>
       <button type="button" class="wd-live">&#8635; Today's real wind</button>
-      <p class="wd-note">The real Rive file from the project. Pick a wind: the rose points to it and its cherub blows. Data in, animation out, no hand-made states.</p>
+      <p class="wd-note">The same .riv file and the same mounting code as the live app, running here in real time. Pick a wind: the state machine goes from thinking to that wind, the rose points to it and its cherub blows.</p>
     </div>`;
   const canvas = root.querySelector("canvas");
   const status = root.querySelector(".wd-status");
