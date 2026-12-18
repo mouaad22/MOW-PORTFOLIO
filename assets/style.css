@@ -154,3 +154,6 @@ ul.dots li{margin:6px 0}
 }
 @media (max-width:520px){.options{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.meta.more{grid-template-columns:repeat(2,1fr);max-width:720px}@media(max-width:640px){.meta.more{grid-template-columns:1fr}}
+.meta.more div{padding-right:24px;line-height:1.5}
