@@ -7,12 +7,34 @@
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let view = "work", slide = 0, lock = false;
 
+
+  // never scroll a home panel on desktop: shrink its content to fit the height
+  const desk = () => innerWidth > 860;
+  panels.forEach(p => { const f = document.createElement("div"); f.className = "fit"; while (p.firstChild) f.appendChild(p.firstChild); p.appendChild(f); p._fit = f; });
+  function fitPanel(p) {
+    const f = p._fit; if (!f || p.hidden) return;
+    if (!desk()) { f.style.removeProperty("--k"); return; }
+    let k = 1; f.style.setProperty("--k", 1);
+    for (let i = 0; i < 5; i++) {
+      const over = f.scrollHeight / f.clientHeight;
+      if (over <= 1.002) break;
+      k = Math.max(0.45, k / over); f.style.setProperty("--k", k.toFixed(4));
+    }
+  }
+  let fitRaf = 0;
+  const refit = () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(() => panels.forEach(fitPanel)); };
+  addEventListener("resize", refit);
+  if (document.fonts) document.fonts.ready.then(refit);
+  const ro = new ResizeObserver(refit);
+  panels.forEach(p => p.querySelectorAll("iframe,.pd,img").forEach(el => ro.observe(el)));
+
   function show(panel) {
     panels.forEach(p => (p.hidden = p !== panel));
     stage.style.setProperty("--bg", panel.dataset.bg);
     stage.style.setProperty("--fg", panel.dataset.fg);
     if (!reduce) { panel.classList.remove("enter"); void panel.offsetWidth; panel.classList.add("enter"); }
     panel.scrollTop = 0;
+    fitPanel(panel);
   }
   function setView(v) {
     if (!panels.some(p => p.dataset.view === v)) v = "work";
